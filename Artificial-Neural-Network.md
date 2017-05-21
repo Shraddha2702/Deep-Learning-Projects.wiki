@@ -37,6 +37,11 @@ All the Steps performed in Python using the Spyder IDE.
 `classifier.fit(X_train,y_train, batch_size=10 ,epochs = 100)`
 
 **Predictions**   
-`y_pred = classifier.predict(X_test)
-y_pred = (y_pred > 0.5)`
+`y_pred = classifier.predict(X_test)   
+y_pred = (y_pred > 0.5)`    
+    
+
+### Outputs   
+![accuracy](https://github.com/Shraddha2702/Deep-Learning-Projects/blob/master/Deep%20Learning%20A-Z/Volume%201%20-%20Supervised%20Deep%20Learning/Part%201%20-%20Artificial%20Neural%20Networks%20(ANN)/Images/accuracyOP.jpg)
+
 
