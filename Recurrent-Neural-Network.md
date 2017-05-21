@@ -40,5 +40,11 @@ real_stock_price = test_set.iloc[:,1:2].values`
 
 ### OUTPUTS
 
-![Alt text](http://full/path/to/img.jpg "Optional title")
-![Alt text](http://full/path/to/img.jpg "Optional title")
+**Prediction when Timestep = 1**   
+![Timestep1](https://github.com/Shraddha2702/Deep-Learning-Projects/blob/master/Deep%20Learning%20A-Z/Volume%201%20-%20Supervised%20Deep%20Learning/Part%203%20-%20Recurrent%20Neural%20Networks%20(RNN)/Images/Prediction.png)
+
+**Prediction when Timestep = 20**   
+![Timestep20](https://github.com/Shraddha2702/Deep-Learning-Projects/blob/master/Deep%20Learning%20A-Z/Volume%201%20-%20Supervised%20Deep%20Learning/Part%203%20-%20Recurrent%20Neural%20Networks%20(RNN)/Images/rnn_20timesteps_1lstmlayers.png)
+
+**Prediction when Timestep = 60**   
+![Timestep60](https://github.com/Shraddha2702/Deep-Learning-Projects/blob/master/Deep%20Learning%20A-Z/Volume%201%20-%20Supervised%20Deep%20Learning/Part%203%20-%20Recurrent%20Neural%20Networks%20(RNN)/Images/rnn_60timesteps_1lstmlayers.png)
