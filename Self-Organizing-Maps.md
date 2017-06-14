@@ -3,7 +3,8 @@ A self-organizing map (SOM) or self-organizing feature map (SOFM) is a type of a
 ![SOM](https://github.com/Shraddha2702/Deep-Learning-Projects/blob/master/Deep%20Learning%20A-Z/Volume%202%20-%20Unsupervised%20Deep%20Learning/Part%204%20-%20Self%20Organizing%20Maps%20(SOM)/Images/som.gif)   
 
 The goal of learning in the self-organizing map is to cause different parts of the network to respond similarly to certain input patterns. This is partly motivated by how visual, auditory or other sensory information is handled in separate parts of the cerebral cortex in the human brain.The weights of the neurons are initialized either to small random values or sampled evenly from the subspace spanned by the two largest principal component eigenvectors. With the latter alternative, learning is much faster because the initial weights already give a good approximation of SOM weights.   
-
+   
+**Project on Investigation Fraud**
 ### Code   
 **Feature Scaling**   
 `from sklearn.preprocessing import MinMaxScaler`   
